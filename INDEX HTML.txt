@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ADVERTISER COMPANY</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#020617;color:#fff}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:15px 30px;background:#000;position:sticky;top:0;z-index:1000}
+header h1{color:#22c55e}
+nav a{color:#fff;margin:0 10px;text-decoration:none;font-size:14px}
+
+.hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:20px}
+.hero h2{font-size:48px;line-height:1.2}
+.hero span{color:#22c55e}
+.hero p{margin-top:10px;opacity:0.8}
+
+.btn{margin-top:20px;padding:15px 35px;border:none;border-radius:30px;background:#22c55e;color:#000;font-weight:600;cursor:pointer;font-size:16px}
+.btn:hover{background:#16a34a}
+
+.badges{margin-top:15px;font-size:14px;opacity:0.7}
+
+.section{padding:70px 20px;text-align:center}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:30px}
+.card{background:#111827;padding:25px;border-radius:12px}
+
+.highlight{color:#22c55e;font-weight:600}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:30px}
+.step{background:#111827;padding:20px;border-radius:10px}
+
+.testimonial{background:#111827;margin:10px;padding:20px;border-radius:10px}
+
+.cta{background:#22c55e;color:#000;padding:50px;text-align:center}
+.cta h2{margin-bottom:10px}
+
+form{margin-top:20px;max-width:400px;margin-left:auto;margin-right:auto}
+input,textarea{width:100%;padding:12px;margin:8px 0;border:none;border-radius:8px}
+
+.urgent{margin-top:10px;font-size:14px;color:#f87171}
+
+footer{background:#000;padding:20px;text-align:center;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>ADVERTISER COMPANY</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Get More <span>Clients & Sales</span> In 30 Days 🚀</h2>
+<p>We help businesses grow with powerful marketing & promotion strategies</p>
+<button class="btn">🔥 Get Free Consultation</button>
+<div class="badges">✔ Trusted by Businesses ✔ Fast Results ✔ Affordable Pricing</div>
+</section>
+
+<section id="services" class="section">
+<h2>What We Do</h2>
+<div class="cards">
+<div class="card"><span class="highlight">Social Media Growth</span><br>Get more followers & engagement</div>
+<div class="card"><span class="highlight">Event Promotion</span><br>Fill your events with audience</div>
+<div class="card"><span class="highlight">Paid Ads</span><br>Generate high-quality leads</div>
+<div class="card"><span class="highlight">Brand Building</span><br>Make your business popular</div>
+</div>
+</section>
+
+<section class="section">
+<h2>How It Works</h2>
+<div class="steps">
+<div class="step">1️⃣ Contact Us</div>
+<div class="step">2️⃣ We Plan Strategy</div>
+<div class="step">3️⃣ You Get Clients</div>
+</div>
+</section>
+
+<section class="section">
+<h2>Client Results</h2>
+<div class="testimonial">"Got 3X more leads in just 15 days!"</div>
+<div class="testimonial">"Best investment for my business growth"</div>
+</section>
+
+<section class="cta">
+<h2>Limited Time Offer ⚡</h2>
+<p>Book your FREE consultation today</p>
+<button class="btn">Call Now</button>
+<div class="urgent">Only few slots left this week</div>
+</section>
+
+<section id="contact" class="section">
+<h2>Get Your Free Strategy Now</h2>
+<form>
+<input type="text" placeholder="Your Name" required>
+<input type="tel" placeholder="Your Phone" required>
+<textarea placeholder="Your Requirement"></textarea>
+<button class="btn">Submit & Get Call</button>
+</form>
+<p style="margin-top:15px">📞 9286152304 | 📞 63981 67041</p>
+</section>
+
+<footer>
+<p>© 2026 ADVERTISER COMPANY | High Converting Website</p>
+</footer>
+
+<!-- Smart WhatsApp Button -->
+<div class="wa-container">
+  <button class="wa-main" onclick="toggleWA()">💬 Chat on WhatsApp</button>
+  <div class="wa-options" id="waOptions">
+    <a href="https://wa.me/919286152304" target="_blank">Chat: 9286152304</a>
+    <a href="https://wa.me/916398167041" target="_blank">Chat: 63981 67041</a>
+  </div>
+</div>
+
+<style>
+.wa-container{position:fixed;bottom:20px;right:20px;z-index:999}
+.wa-main{
+  background:#25D366;color:#fff;border:none;
+  padding:14px 20px;border-radius:30px;
+  font-weight:600;cursor:pointer;
+  box-shadow:0 4px 10px rgba(0,0,0,0.4);
+}
+.wa-options{
+  display:none;flex-direction:column;
+  margin-bottom:10px;
+}
+.wa-options a{
+  background:#1ebe5d;color:#fff;
+  padding:10px 15px;margin:5px 0;
+  border-radius:20px;text-decoration:none;
+  font-size:14px;
+}
+</style>
+
+<script>
+function toggleWA(){
+  var x = document.getElementById("waOptions");
+  x.style.display = (x.style.display === "flex") ? "none" : "flex";
+}
+</script>
+
+<script>
+// Google Sheets CRM Integration
+// STEP 1: Replace below URL with your Google Apps Script Web App URL
+const SCRIPT_URL = "PASTE_YOUR_GOOGLE_SCRIPT_URL_HERE";
+
+document.querySelector("form").addEventListener("submit", async function(e){
+  e.preventDefault();
+
+  const name = document.querySelector('input[type="text"]').value;
+  const phone = document.querySelector('input[type="tel"]').value;
+  const msg = document.querySelector('textarea').value;
+
+  const data = { name, phone, message: msg };
+
+  try{
+    await fetch(SCRIPT_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data)
+    });
+
+    alert("Lead Submitted Successfully! We will contact you soon.");
+    this.reset();
+  }catch(err){
+    alert("Error submitting lead. Please try again.");
+    console.error(err);
+  }
+});
+</script>
+
+</body>
+</html>
